@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Product Version: Vivado v2024.2 (64-bit)                                     -->
+<!--                                                                              -->
+<!-- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.                        -->
+<!-- Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.        -->
+
+<hwsession version="1" minor="2">
+  <device name="xc7z010_1" gui_info="dashboard1=hw_ila_1[xc7z010_1/hw_ila_1/Settings=ILA_SETTINGS_1;xc7z010_1/hw_ila_1/Status=ILA_STATUS_1;xc7z010_1/hw_ila_1/Capture Setup=ILA_CAPTURE_1;xc7z010_1/hw_ila_1/Waveform=ILA_WAVE_1;xc7z010_1/hw_ila_1/Trigger Setup=ILA_TRIGGER_1;]"/>
+  <ObjectList object_type="hw_device" gui_info="">
+    <Object name="xc7z010_1" gui_info="">
+      <Properties Property="FULL_PROBES.FILE" value="$_project_name_.runs/impl_1/crc32_bd_wrapper.ltx"/>
+      <Properties Property="PROBES.FILE" value="$_project_name_.runs/impl_1/crc32_bd_wrapper.ltx"/>
+      <Properties Property="PROGRAM.HW_BITSTREAM" value="$_project_name_.runs/impl_1/crc32_bd_wrapper.bit"/>
+      <Properties Property="SLR.COUNT" value="1"/>
+    </Object>
+  </ObjectList>
+  <ObjectList object_type="hw_ila" gui_info="">
+    <Object name="crc32_bd_i/system_ila_0/U0/ila_lib" gui_info="">
+      <Properties Property="CONTROL.TRIGGER_CONDITION" value="AND"/>
+      <Properties Property="CORE_REFRESH_RATE_MS" value="500"/>
+    </Object>
+  </ObjectList>
+  <ObjectList object_type="hw_probe" gui_info="">
+    <Object name="crc32_bd_i/system_ila_0/U0/probe2[0:0]" gui_info="Trigger Setup=0"/>
+  </ObjectList>
+  <probeset name="hw project" active="false">
+    <probe type="ila" busType="bus" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq32&apos;hXXXX_XXXX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq32&apos;hXXXX_XXXX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="hw_ila_1"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe0[31:0]"/>
+        <Option Id="NAME.CUSTOM" value="crc_out"/>
+        <Option Id="NAME.SELECT" value="Custom"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq32&apos;hXXXX_XXXX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[31]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[30]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[29]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[28]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[27]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[26]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[25]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[24]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[23]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[22]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[21]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[20]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[19]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[18]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[17]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[16]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[15]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[14]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[13]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[12]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[11]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[10]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[9]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[8]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[7]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[6]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[5]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[4]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[3]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[2]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[1]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe0[0]"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="bus" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq32&apos;hXXXX_XXXX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq32&apos;hXXXX_XXXX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="UNSIGNED"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="hw_ila_1"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe1[31:0]"/>
+        <Option Id="NAME.CUSTOM" value="cycle_cnt"/>
+        <Option Id="NAME.SELECT" value="Custom"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq32&apos;hXXXX_XXXX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[31]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[30]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[29]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[28]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[27]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[26]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[25]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[24]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[23]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[22]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[21]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[20]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[19]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[18]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[17]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[16]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[15]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[14]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[13]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[12]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[11]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[10]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[9]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[8]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[7]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[6]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[5]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[4]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[3]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[2]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[1]"/>
+        <net name="crc32_bd_i/system_ila_0/U0/probe1[0]"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="bus" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq1&apos;b1"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="hw_ila_1"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe2[0]"/>
+        <Option Id="NAME.CUSTOM" value="done"/>
+        <Option Id="NAME.SELECT" value="Custom"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq1&apos;b1"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="crc32_bd_i/system_ila_0/U0/probe2[0]"/>
+      </nets>
+    </probe>
+  </probeset>
+</hwsession>

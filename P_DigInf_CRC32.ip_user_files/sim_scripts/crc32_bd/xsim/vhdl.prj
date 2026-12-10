@@ -1,0 +1,14 @@
+vhdl xil_defaultlib  \
+"c:/Users/Max/Documents/GIT/Prak/P_DigInf_CRC32/P_DigInf_CRC32.gen/sources_1/bd/crc32_bd/ip/crc32_bd_blk_mem_gen_0_0/crc32_bd_blk_mem_gen_0_0_sim_netlist.vhdl" \
+"c:/Users/Max/Documents/GIT/Prak/P_DigInf_CRC32/P_DigInf_CRC32.gen/sources_1/bd/crc32_bd/ip/crc32_bd_clk_wiz_0_0/crc32_bd_clk_wiz_0_0_sim_netlist.vhdl" \
+"../../../bd/crc32_bd/ip/crc32_bd_proc_sys_reset_0_0/sim/crc32_bd_proc_sys_reset_0_0.vhd" \
+"../../../bd/crc32_bd/ip/crc32_bd_proc_sys_reset_1_0/sim/crc32_bd_proc_sys_reset_1_0.vhd" \
+"c:/Users/Max/Documents/GIT/Prak/P_DigInf_CRC32/P_DigInf_CRC32.gen/sources_1/bd/crc32_bd/ip/crc32_bd_processing_system7_0_0/crc32_bd_processing_system7_0_0_sim_netlist.vhdl" \
+"../../../bd/crc32_bd/ip/crc32_bd_bram_crc32_controller_0_0/sim/crc32_bd_bram_crc32_controller_0_0.vhd" \
+"../../../bd/crc32_bd/ip/crc32_bd_system_ila_0_0/bd_0/ip/ip_0/sim/bd_ad37_ila_lib_0.vhd" \
+"../../../bd/crc32_bd/ip/crc32_bd_system_ila_0_0/bd_0/sim/bd_ad37.vhd" \
+"../../../bd/crc32_bd/ip/crc32_bd_system_ila_0_0/sim/crc32_bd_system_ila_0_0.vhd" \
+"../../../bd/crc32_bd/sim/crc32_bd.vhd" \
+
+# Do not sort compile order
+nosort
